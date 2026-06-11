@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>Fuzzy Tsukamoto - Analisis Kepuasan Belajar</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="card">
+            <div class="header">
+                <div class="header-row">
+                    <h1>Analisis Kepuasan Belajar</h1>
+                    <button id="logoutBtn" class="btn-logout-top">Logout</button>
+                </div>
+                <p>Metode Fuzzy Tsukamoto</p>
+            </div>
+            
+            <div class="content">
+                <!-- Info User -->
+                <div class="user-info" id="userInfo">
+                    <span id="userNameDisplay"></span>
+                </div>
+
+                <!-- Input Section -->
+                <div class="input-section">
+                    <div class="input-group">
+                        <label for="intensitas">
+                            Intensitas Belajar
+                        </label>
+                        <div class="input-wrapper">
+                            <input type="range" id="intensitasSlider" min="0" max="100" value="0" step="1">
+                            <div class="number-input">
+                                <input type="number" id="intensitas" value="0" min="0" max="100" step="1">
+                                <span class="unit">%</span>
+                            </div>
+                        </div>
+                        <div class="range-hint">
+                            <span>0% = sangat jarang belajar</span>
+                            <span>100% = sangat intens belajar</span>
+                        </div>
+                    </div>
+
+                    <div class="input-group">
+                        <label for="materi">
+                            Kelengkapan Materi
+                        </label>
+                        <div class="input-wrapper">
+                            <input type="range" id="materiSlider" min="0" max="100" value="0" step="1">
+                            <div class="number-input">
+                                <input type="number" id="materi" value="0" min="0" max="100" step="1">
+                                <span class="unit">%</span>
+                            </div>
+                        </div>
+                        <div class="range-hint">
+                            <span>0% = materi tidak lengkap</span>
+                            <span>100% = materi sangat lengkap</span>
+                        </div>
+                    </div>
+                </div>
+
+                <button id="hitungBtn" class="btn-hitung">
+                    Hitung Kepuasan
+                </button>
+
+                <!-- Result Section -->
+                <div id="resultContainer">
+                    <div class="empty-state">
+                        <h3>Belum Ada Hasil</h3>
+                        <p>Masukkan nilai intensitas belajar dan kelengkapan materi, lalu klik tombol "Hitung Kepuasan"</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer">
+                <p>Menggunakan metode Fuzzy Tsukamoto | Hasil akurat & terpercaya</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>Selamat Datang - Fuzzy Tsukamoto</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="card">
+            <div class="header">
+                <h1>Analisis Kepuasan Belajar</h1>
+                <p>Metode Fuzzy Tsukamoto</p>
+            </div>
+            
+            <div class="content">
+                <!-- Halaman Selamat Datang -->
+                <div id="welcomeSection" class="welcome-section">
+                    <div class="welcome-icon">
+                        <div class="icon-large">📊</div>
+                    </div>
+                    <h2>Selamat Datang!</h2>
+                    <p>Sistem Analisis Kepuasan Belajar menggunakan metode Fuzzy Tsukamoto akan membantu Anda mengukur tingkat kepuasan belajar berdasarkan:</p>
+                    <ul class="feature-list">
+                        <li>Intensitas Belajar</li>
+                        <li>Kelengkapan Materi</li>
+                    </ul>
+                    <button id="startBtn" class="btn-start">Mulai Hitung Kepuasan</button>
+                </div>
+
+                <!-- Form Login & Register (awalnya tersembunyi) -->
+                <div id="authSection" class="auth-section hidden">
+                    <div class="tab-container">
+                        <button id="loginTab" class="tab active">Login</button>
+                        <button id="registerTab" class="tab">Register</button>
+                    </div>
+
+                    <!-- Form Login -->
+                    <div id="loginForm" class="form-container">
+                        <div class="input-group">
+                            <label for="loginUsername">Username</label>
+                            <input type="text" id="loginUsername" placeholder="Masukkan username" class="input-field">
+                        </div>
+                        <div class="input-group">
+                            <label for="loginPassword">Password</label>
+                            <input type="password" id="loginPassword" placeholder="Masukkan password" class="input-field">
+                        </div>
+                        <button id="loginBtn" class="btn-submit">Login</button>
+                        <div id="loginError" class="error-message"></div>
+                    </div>
+
+                    <!-- Form Register -->
+                    <div id="registerForm" class="form-container hidden">
+                        <div class="input-group">
+                            <label for="regUsername">Username</label>
+                            <input type="text" id="regUsername" placeholder="Minimal 3 karakter" class="input-field">
+                        </div>
+                        <div class="input-group">
+                            <label for="regPassword">Password</label>
+                            <input type="password" id="regPassword" placeholder="Minimal 4 karakter" class="input-field">
+                        </div>
+                        <div class="input-group">
+                            <label for="regConfirmPassword">Konfirmasi Password</label>
+                            <input type="password" id="regConfirmPassword" placeholder="Ulangi password" class="input-field">
+                        </div>
+                        <button id="registerBtn" class="btn-submit">Register</button>
+                        <div id="registerError" class="error-message"></div>
+                    </div>
+                    
+                    <button id="backToWelcomeBtn" class="btn-back">Kembali</button>
+                </div>
+            </div>
+
+            <div class="footer">
+                <p>Sistem Analisis Kepuasan Belajar dengan Fuzzy Tsukamoto</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="auth.js"></script>
+</body>
+</html>
